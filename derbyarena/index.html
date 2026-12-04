@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Derby Arena · LenstedReal</title>
-  <meta name="description" content="Derby Arena — zırhlı araçlarla arena derbisi. 210 bölüm, 9 sezon, 13 araç. Çok yakında Google Play'de.">
+  <meta name="description" content="Derby Arena — zırhlı araçlarla arena derbisi. 210 bölüm, 9 sezon, 13 araç. Şimdi Google Play'de.">
   <meta name="robots" content="index,follow">
   <meta name="theme-color" content="#121318">
   <link rel="icon" href="store/play-icon-512.png">
@@ -84,13 +84,6 @@
     footer .contact { display:flex; flex-wrap:wrap; align-items:center; column-gap:14px; }
     footer a { display:inline-block; padding:10px 0; color:#cfe9f7; overflow-wrap:anywhere; }
 
-    /* Not on Google Play yet: a status pill stands where the store badge would be. */
-    .soon { display:inline-flex; align-items:center; gap:10px; min-height:56px; padding:8px 20px; border-radius:14px; border:1px solid #ff8a1f88; background:#ff8a1f24; color:#ffe2c4; font-weight:800; line-height:1.25; text-align:left; }
-    .soon i { width:10px; height:10px; border-radius:50%; background:#ff8a1f; flex-shrink:0; animation:soon 1.8s ease-out infinite; }
-    .soon small { display:block; color:#f3c79b; font-weight:600; font-size:.82rem; }
-    @keyframes soon { 0% { box-shadow:0 0 0 0 #ff8a1f99; } 100% { box-shadow:0 0 0 12px #ff8a1f00; } }
-    .tag { display:inline-flex; align-items:center; min-height:40px; padding:0 16px; border-radius:999px; border:1px dashed rgba(255,255,255,.28); color:var(--muted); font-weight:700; font-size:.92rem; }
-
     @media (max-width:760px) {
       .hero { grid-template-columns:1fr; padding:40px 0 32px; text-align:center; }
       .hero p { margin-left:auto; margin-right:auto; }
@@ -119,10 +112,10 @@
         <h1>Derby <em>Arena</em></h1>
         <p>Zırhlı araçlarla arena derbisi. 210 bölüm, 9 sezon ve 13 araç; garaj ve kişiselleştirilebilir kontroller.</p>
         <div class="cta">
-          <span class="soon"><i></i><span>Çok yakında Google Play'de<small>Coming soon to Google Play</small></span></span>
-          <span class="tag">Kapalı testte</span>
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.lenstedreal.derbyarena"><img src="/google-play-badge.png" alt="Google Play'den indir" width="811" height="241"></a>
+          <a class="btn ghost" href="#belgeler">Ücretsiz</a>
         </div>
-        <p class="note">An armoured-vehicle arena derby: 210 levels, 9 seasons, 13 vehicles, a garage and customisable controls.</p>
+        <p class="note">An armoured-vehicle arena derby: 210 levels, 9 seasons, 13 vehicles, a garage and customisable controls. Free to play on Google Play.</p>
       </div>
       <div class="art">
         <img src="store/play-icon-512.png" alt="Derby Arena" width="512" height="512">
